@@ -14,7 +14,7 @@ QPX で使う代謝パスウェイの GPML（GPML 2013a）を、Web ブラウザ
 Node.js 26.13.0 以上の 26.x LTS が必要（[必要なもの](#必要なもの)参照）。
 
 ```sh
-git clone https://github.com/dogrunjp/Pathway2Cool.git
+git clone https://github.com/bonohu/Pathway2Cool.git
 cd Pathway2Cool
 npm install
 npm run dev
