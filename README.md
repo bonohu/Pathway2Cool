@@ -14,7 +14,7 @@ Both editors share the same pathway model, so edits in one are reflected in the 
 Requires Node.js 26.13.0 (LTS, 26.x) (see [Requirements](#requirements)).
 
 ```sh
-git clone https://github.com/dogrunjp/Pathway2Cool.git
+git clone https://github.com/bonohu/Pathway2Cool.git
 cd Pathway2Cool
 npm install
 npm run dev
